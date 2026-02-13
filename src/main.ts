@@ -1,0 +1,1 @@
+const launchProject  = "Welcome to a document validator model";

@@ -1,4 +1,4 @@
-import {createWorker} from 'tesseract.js';
+import { createWorker } from 'tesseract.js';
 
 async function initValidator() {
     const video = document.getElementById('webcam') as HTMLVideoElement;

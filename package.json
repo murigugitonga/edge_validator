@@ -4,15 +4,18 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build" : "tsc",
-    "watch" : "tsc -w",
-    "serve" : "npx servor --reload"
+    "build": "tsc",
+    "watch": "tsc -w",
+    "serve": "npx servor --reload"
   },
-  "devDependecies" : {
-    "typescript" : "^5.9.3"
+  "devDependecies": {
+    "typescript": "^5.9.3"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "module",
+  "dependencies": {
+    "tesseract.js": "^7.0.0"
+  }
 }
